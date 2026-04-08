@@ -1,6 +1,6 @@
-# Flask Web App
+# ApolloWeb
 
-This is a basic Flask web application.
+Version of my AI-based antivirus for web. Uses smartest version of model
 
 ## Setup
 
