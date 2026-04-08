@@ -1,6 +1,6 @@
 # ApolloWeb
 
-Version of my AI-based antivirus for web. Uses smartest version of model
+Version of my AI-based antivirus for web. Uses smartest version of the model
 
 ## Setup
 
